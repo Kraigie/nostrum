@@ -71,7 +71,7 @@ defmodule Nostrum.Voice.Audio do
           rtp_pad = binary_part(no_ext, byte_size(no_pad), byte_size(no_ext) - byte_size(no_pad))
           {header, rtp_ext, opus, rtp_pad}
         else
-          _empty -> get_rtp_packet(v, ssrc_map)
+          _empty_or_error -> get_rtp_packet(v, ssrc_map)
         end
     end
   end

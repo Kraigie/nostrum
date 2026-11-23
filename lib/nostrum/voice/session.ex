@@ -173,17 +173,19 @@ defmodule Nostrum.Voice.Session do
       <<header::bytes-size(12), _::binary>> = data ->
         <<_::16, seq::integer-16, time::integer-32, ssrc::integer-32>> = header
 
-        opus =
-          state
-          |> Crypto.decrypt(data)
-          |> Opus.strip_rtp_ext()
-          |> Opus.strip_rtp_padding(header)
-          |> Crypto.dave_decrypt(state.dave_session, state.ssrc_map[ssrc])
+        state
+        |> Crypto.decrypt(data)
+        |> Opus.strip_rtp_ext()
+        |> Opus.strip_rtp_padding(header)
+        |> Crypto.dave_decrypt(state.dave_session, state.ssrc_map[ssrc])
+        |> then(fn
+          opus when byte_size(opus) > 0 ->
+            incoming_packet = Payload.voice_incoming_packet({{seq, time, ssrc}, opus})
+            Dispatch.handle(incoming_packet, state)
 
-        if byte_size(opus) > 0 do
-          incoming_packet = Payload.voice_incoming_packet({{seq, time, ssrc}, opus})
-          Dispatch.handle(incoming_packet, state)
-        end
+          _empty_or_error ->
+            :noop
+        end)
     end
 
     {:noreply, state}
