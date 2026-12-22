@@ -645,6 +645,7 @@ defmodule Nostrum.Struct.Channel do
 
   Similar to a forum channel, but optimized for media-heavy content.
   """
+  @typedoc since: "NEXTVERSION"
   @type guild_media_channel :: %__MODULE__{
           id: id,
           guild_id: guild_id,
