@@ -1230,7 +1230,7 @@ defmodule Nostrum.Api.Ratelimiter do
       {:ok, {status, _, body}} ->
         response =
           case JSON.decode(body) do
-            {:ok, parsed} -> Nostrum.Util.safe_atom_map(parsed)
+            {:ok, parsed} -> Util.safe_atom_map(parsed)
             _error -> body
           end
 

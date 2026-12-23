@@ -4,6 +4,7 @@ defmodule Nostrum.Struct.Embed.Provider do
   """
 
   alias Nostrum.Util
+
   defstruct [
     :name,
     :url

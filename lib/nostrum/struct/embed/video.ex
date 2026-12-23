@@ -4,6 +4,7 @@ defmodule Nostrum.Struct.Embed.Video do
   """
 
   alias Nostrum.Util
+
   defstruct [
     :url,
     :height,

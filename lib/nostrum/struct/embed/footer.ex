@@ -4,6 +4,7 @@ defmodule Nostrum.Struct.Embed.Footer do
   """
 
   alias Nostrum.Util
+
   defstruct [
     :text,
     :icon_url,

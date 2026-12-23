@@ -4,6 +4,7 @@ defmodule Nostrum.Struct.Embed.Thumbnail do
   """
 
   alias Nostrum.Util
+
   defstruct [
     :url,
     :proxy_url,

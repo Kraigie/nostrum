@@ -4,6 +4,7 @@ defmodule Nostrum.Struct.Embed.Field do
   """
 
   alias Nostrum.Util
+
   defstruct [
     :name,
     :value,
