@@ -50,7 +50,7 @@ defmodule Nostrum.Voice.Session do
         Logger.metadata(guild: guild_id, channel: channel_id, bot: bot_options.name)
     end
 
-    [host, port] = String.split(voice.gateway, ":")
+    [host, port, ws_basepath] = String.split(voice.gateway, [":", "/"], parts: 3)
 
     gun_opts = %{
       protocols: [:http],
@@ -62,7 +62,7 @@ defmodule Nostrum.Voice.Session do
     {:ok, worker} = :gun.open(:binary.bin_to_list(host), String.to_integer(port), gun_opts)
 
     {:ok, :http} = :gun.await_up(worker, @timeout_connect)
-    stream = :gun.ws_upgrade(worker, @gateway_qs)
+    stream = :gun.ws_upgrade(worker, "/#{ws_basepath}/#{@gateway_qs}")
     {:upgrade, ["websocket"], _} = :gun.await(worker, stream, @timeout_ws_upgrade)
 
     state = %VoiceWSState{
