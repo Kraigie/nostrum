@@ -21,9 +21,9 @@ defmodule Nostrum.Struct.Guild.Member do
   ```
   """
 
+  alias Nostrum.{Constants, Permission, Snowflake, Util}
   alias Nostrum.Struct.{Channel, Guild, User}
   alias Nostrum.Struct.Guild.Role
-  alias Nostrum.{Constants, Permission, Snowflake, Util}
   import Bitwise
 
   defstruct [

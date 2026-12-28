@@ -3,9 +3,9 @@ defmodule Nostrum.Struct.Guild.ScheduledEvent do
   Struct representing a scheduled event in a guild.
   """
 
+  alias Nostrum.{Snowflake, Util}
   alias Nostrum.Struct.Guild.ScheduledEvent.EntityMetadata
   alias Nostrum.Struct.User
-  alias Nostrum.{Snowflake, Util}
 
   defstruct [
     :id,

@@ -4,9 +4,9 @@ defmodule Nostrum.Struct.Interaction do
 
   alias Nostrum.Snowflake
   alias Nostrum.Struct.ApplicationCommandInteractionData
+  alias Nostrum.Struct.{Channel, Guild, Message}
   alias Nostrum.Struct.Guild.Member
   alias Nostrum.Struct.User
-  alias Nostrum.Struct.{Channel, Guild, Message}
   alias Nostrum.Util
 
   defstruct [

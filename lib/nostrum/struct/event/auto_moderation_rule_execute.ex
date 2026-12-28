@@ -5,8 +5,8 @@ defmodule Nostrum.Struct.Event.AutoModerationRuleExecute do
   """
   @moduledoc since: "0.7.0"
 
-  alias Nostrum.Struct.{AutoModerationRule, Channel, Guild, Message, User}
   alias Nostrum.{Snowflake, Util}
+  alias Nostrum.Struct.{AutoModerationRule, Channel, Guild, Message, User}
 
   defstruct [
     :guild_id,

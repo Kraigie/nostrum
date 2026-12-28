@@ -4,8 +4,8 @@ defmodule Nostrum.Struct.ThreadMember do
   """
   @moduledoc since: "0.5.1"
 
-  alias Nostrum.Struct.{Guild, User}
   alias Nostrum.{Snowflake, Util}
+  alias Nostrum.Struct.{Guild, User}
 
   defstruct [
     :id,

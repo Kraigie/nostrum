@@ -88,8 +88,8 @@ defmodule Nostrum.Struct.Component do
 
   defmacro __using__(_opts) do
     quote do
-      alias Nostrum.Struct.Component.{ActionRow, Button, Option, SelectMenu, TextInput}
       alias Nostrum.Struct.{Component, Emoji}
+      alias Nostrum.Struct.Component.{ActionRow, Button, Option, SelectMenu, TextInput}
       alias Nostrum.Util
       @before_compile Component
     end

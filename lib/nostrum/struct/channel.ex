@@ -115,9 +115,10 @@ defmodule Nostrum.Struct.Channel do
     def to_string(channel), do: @for.mention(channel)
   end
 
-  alias Nostrum.Struct.{Channel, Guild, Message, Overwrite, User}
   alias Nostrum.{Snowflake, Util}
+  alias Nostrum.Struct.{Channel, Guild, Message, Overwrite, User}
 
+  # credo:disable-for-next-line Credo.Check.Warning.StructFieldAmount
   defstruct [
     :id,
     :type,
