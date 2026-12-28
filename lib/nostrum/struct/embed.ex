@@ -76,7 +76,6 @@ defmodule Nostrum.Struct.Embed do
   be ignored.
   """
 
-  alias Jason.{Encode, Encoder}
   alias Nostrum.Struct.Embed.{Author, Field, Footer, Image, Provider, Thumbnail, Video}
   alias Nostrum.Util
 

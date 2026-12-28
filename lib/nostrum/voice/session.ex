@@ -158,7 +158,8 @@ defmodule Nostrum.Voice.Session do
   end
 
   def handle_info({:gun_up, worker, _proto}, state) do
-    stream = :gun.ws_upgrade(worker, @gateway_qs)
+    %URI{path: path} = URI.parse("//#{state.gateway}")
+    stream = :gun.ws_upgrade(worker, "#{path}#{@gateway_qs}")
     {:upgrade, ["websocket"], _} = :gun.await(worker, stream, @timeout_ws_upgrade)
     Logger.warning("Reconnected after connection broke")
     {:noreply, %{state | heartbeat_ack: true}}
