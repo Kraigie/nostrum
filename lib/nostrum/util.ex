@@ -101,7 +101,7 @@ defmodule Nostrum.Util do
   end
 
   def handle_gateway_response({:ok, body}) do
-    body = Jason.decode!(body)
+    body = JSON.decode!(body)
 
     "wss://" <> url = body["url"]
     shards = if body["shards"], do: body["shards"], else: 1
@@ -122,7 +122,7 @@ defmodule Nostrum.Util do
   if any results from Discord are giving variable keys. Since we *will* define all
   types of objects returned by Discord, the amount of new atoms created *SHOULD* be 0. 👀
   """
-  @spec safe_atom_map(map) :: map
+  @spec safe_atom_map(term) :: term
   def safe_atom_map(term) do
     case term do
       # to handle the rare occasion that discord leaks a `:__struct__` key
