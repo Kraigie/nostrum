@@ -102,63 +102,63 @@ nostrum
 <p><a href="Nostrum.Struct.Embed.html"><code class="inline">Nostrum.Struct.Embed</code></a>s can be built using this module's builder functions
 or standard <a href="https://hexdocs.pm/elixir/Map.html"><code class="inline">Map</code></a> syntax:</p><pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nc">Nostrum.Struct.Embed</span><span class="w">
 </span><span class="gp unselectable">...&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="p" data-group-id="7313112994-1">%</span><span class="nc" data-group-id="7313112994-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="7313112994-1">{</span><span class="p" data-group-id="7313112994-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_title</span><span class="p" data-group-id="7313112994-2">(</span><span class="s">&quot;craig&quot;</span><span class="p" data-group-id="7313112994-2">)</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_description</span><span class="p" data-group-id="7313112994-3">(</span><span class="s">&quot;nostrum&quot;</span><span class="p" data-group-id="7313112994-3">)</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_url</span><span class="p" data-group-id="7313112994-4">(</span><span class="s">&quot;https://google.com/&quot;</span><span class="p" data-group-id="7313112994-4">)</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_timestamp</span><span class="p" data-group-id="7313112994-5">(</span><span class="s">&quot;2016-05-05T21:04:13.203Z&quot;</span><span class="p" data-group-id="7313112994-5">)</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_color</span><span class="p" data-group-id="7313112994-6">(</span><span class="mi">431_948</span><span class="p" data-group-id="7313112994-6">)</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_field</span><span class="p" data-group-id="7313112994-7">(</span><span class="s">&quot;Field 1&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Test&quot;</span><span class="p" data-group-id="7313112994-7">)</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_field</span><span class="p" data-group-id="7313112994-8">(</span><span class="s">&quot;Field 2&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;More test&quot;</span><span class="p">,</span><span class="w"> </span><span class="no">true</span><span class="p" data-group-id="7313112994-8">)</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="p" data-group-id="3266929105-1">%</span><span class="nc" data-group-id="3266929105-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="3266929105-1">{</span><span class="p" data-group-id="3266929105-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_title</span><span class="p" data-group-id="3266929105-2">(</span><span class="s">&quot;craig&quot;</span><span class="p" data-group-id="3266929105-2">)</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_description</span><span class="p" data-group-id="3266929105-3">(</span><span class="s">&quot;nostrum&quot;</span><span class="p" data-group-id="3266929105-3">)</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_url</span><span class="p" data-group-id="3266929105-4">(</span><span class="s">&quot;https://google.com/&quot;</span><span class="p" data-group-id="3266929105-4">)</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_timestamp</span><span class="p" data-group-id="3266929105-5">(</span><span class="s">&quot;2016-05-05T21:04:13.203Z&quot;</span><span class="p" data-group-id="3266929105-5">)</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_color</span><span class="p" data-group-id="3266929105-6">(</span><span class="mi">431_948</span><span class="p" data-group-id="3266929105-6">)</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_field</span><span class="p" data-group-id="3266929105-7">(</span><span class="s">&quot;Field 1&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Test&quot;</span><span class="p" data-group-id="3266929105-7">)</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">put_field</span><span class="p" data-group-id="3266929105-8">(</span><span class="s">&quot;Field 2&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;More test&quot;</span><span class="p">,</span><span class="w"> </span><span class="no">true</span><span class="p" data-group-id="3266929105-8">)</span><span class="w">
 </span><span class="gp unselectable">...&gt; </span><span class="n">embed</span><span class="w">
-</span><span class="p" data-group-id="7313112994-9">%</span><span class="nc" data-group-id="7313112994-9">Nostrum.Struct.Embed</span><span class="p" data-group-id="7313112994-9">{</span><span class="w">
+</span><span class="p" data-group-id="3266929105-9">%</span><span class="nc" data-group-id="3266929105-9">Nostrum.Struct.Embed</span><span class="p" data-group-id="3266929105-9">{</span><span class="w">
   </span><span class="ss">title</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;craig&quot;</span><span class="p">,</span><span class="w">
   </span><span class="ss">description</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;nostrum&quot;</span><span class="p">,</span><span class="w">
   </span><span class="ss">url</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://google.com/&quot;</span><span class="p">,</span><span class="w">
   </span><span class="ss">timestamp</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;2016-05-05T21:04:13.203Z&quot;</span><span class="p">,</span><span class="w">
   </span><span class="ss">color</span><span class="p">:</span><span class="w"> </span><span class="mi">431_948</span><span class="p">,</span><span class="w">
-  </span><span class="ss">fields</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="7313112994-10">[</span><span class="w">
-    </span><span class="p" data-group-id="7313112994-11">%</span><span class="nc" data-group-id="7313112994-11">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="7313112994-11">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 1&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Test&quot;</span><span class="p" data-group-id="7313112994-11">}</span><span class="p">,</span><span class="w">
-    </span><span class="p" data-group-id="7313112994-12">%</span><span class="nc" data-group-id="7313112994-12">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="7313112994-12">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 2&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;More test&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">inline</span><span class="p">:</span><span class="w"> </span><span class="no">true</span><span class="p" data-group-id="7313112994-12">}</span><span class="w">
-  </span><span class="p" data-group-id="7313112994-10">]</span><span class="w">
-</span><span class="p" data-group-id="7313112994-9">}</span></code></pre><h2 id="module-using-structs" class="section-heading">
+  </span><span class="ss">fields</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="3266929105-10">[</span><span class="w">
+    </span><span class="p" data-group-id="3266929105-11">%</span><span class="nc" data-group-id="3266929105-11">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="3266929105-11">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 1&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Test&quot;</span><span class="p" data-group-id="3266929105-11">}</span><span class="p">,</span><span class="w">
+    </span><span class="p" data-group-id="3266929105-12">%</span><span class="nc" data-group-id="3266929105-12">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="3266929105-12">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 2&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;More test&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">inline</span><span class="p">:</span><span class="w"> </span><span class="no">true</span><span class="p" data-group-id="3266929105-12">}</span><span class="w">
+  </span><span class="p" data-group-id="3266929105-10">]</span><span class="w">
+</span><span class="p" data-group-id="3266929105-9">}</span></code></pre><h2 id="module-using-structs" class="section-heading">
   <a href="#module-using-structs" class="hover-link">
     <i class="ri-link-m" aria-hidden="true"></i>
   </a>
   <span class="text">Using structs</span>
 </h2>
 <p>You can also create <a href="Nostrum.Struct.Embed.html"><code class="inline">Nostrum.Struct.Embed</code></a>s from structs, by using the
-<a href="Nostrum.Struct.Embed.html"><code class="inline">Nostrum.Struct.Embed</code></a> module. Here's how the example above could be build using structs</p><pre><code class="makeup elixir" translate="no"><span class="w">  </span><span class="kd">defmodule</span><span class="w"> </span><span class="nc">MyApp.MyStruct</span><span class="w"> </span><span class="k" data-group-id="8918533811-1">do</span><span class="w">
+<a href="Nostrum.Struct.Embed.html"><code class="inline">Nostrum.Struct.Embed</code></a> module. Here's how the example above could be build using structs</p><pre><code class="makeup elixir" translate="no"><span class="w">  </span><span class="kd">defmodule</span><span class="w"> </span><span class="nc">MyApp.MyStruct</span><span class="w"> </span><span class="k" data-group-id="2143093320-1">do</span><span class="w">
     </span><span class="kn">use</span><span class="w"> </span><span class="nc">Nostrum.Struct.Embed</span><span class="w">
 
-    </span><span class="kd">defstruct</span><span class="w"> </span><span class="p" data-group-id="8918533811-2">[</span><span class="p" data-group-id="8918533811-2">]</span><span class="w">
+    </span><span class="kd">defstruct</span><span class="w"> </span><span class="p" data-group-id="2143093320-2">[</span><span class="p" data-group-id="2143093320-2">]</span><span class="w">
 
-    </span><span class="kd">def</span><span class="w"> </span><span class="nf">title</span><span class="p" data-group-id="8918533811-3">(</span><span class="bp">_</span><span class="p" data-group-id="8918533811-3">)</span><span class="p">,</span><span class="w"> </span><span class="ss">do</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;craig&quot;</span><span class="w">
-    </span><span class="kd">def</span><span class="w"> </span><span class="nf">description</span><span class="p" data-group-id="8918533811-4">(</span><span class="bp">_</span><span class="p" data-group-id="8918533811-4">)</span><span class="p">,</span><span class="w"> </span><span class="ss">do</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;nostrum&quot;</span><span class="w">
-    </span><span class="kd">def</span><span class="w"> </span><span class="nf">url</span><span class="p" data-group-id="8918533811-5">(</span><span class="bp">_</span><span class="p" data-group-id="8918533811-5">)</span><span class="p">,</span><span class="w"> </span><span class="ss">do</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://google.com/&quot;</span><span class="w">
-    </span><span class="kd">def</span><span class="w"> </span><span class="nf">timestamp</span><span class="p" data-group-id="8918533811-6">(</span><span class="bp">_</span><span class="p" data-group-id="8918533811-6">)</span><span class="p">,</span><span class="w"> </span><span class="ss">do</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;2016-05-05T21:04:13.203Z&quot;</span><span class="w">
-    </span><span class="kd">def</span><span class="w"> </span><span class="nf">color</span><span class="p" data-group-id="8918533811-7">(</span><span class="bp">_</span><span class="p" data-group-id="8918533811-7">)</span><span class="p">,</span><span class="w"> </span><span class="ss">do</span><span class="p">:</span><span class="w"> </span><span class="mi">431_948</span><span class="w">
+    </span><span class="kd">def</span><span class="w"> </span><span class="nf">title</span><span class="p" data-group-id="2143093320-3">(</span><span class="bp">_</span><span class="p" data-group-id="2143093320-3">)</span><span class="p">,</span><span class="w"> </span><span class="ss">do</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;craig&quot;</span><span class="w">
+    </span><span class="kd">def</span><span class="w"> </span><span class="nf">description</span><span class="p" data-group-id="2143093320-4">(</span><span class="bp">_</span><span class="p" data-group-id="2143093320-4">)</span><span class="p">,</span><span class="w"> </span><span class="ss">do</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;nostrum&quot;</span><span class="w">
+    </span><span class="kd">def</span><span class="w"> </span><span class="nf">url</span><span class="p" data-group-id="2143093320-5">(</span><span class="bp">_</span><span class="p" data-group-id="2143093320-5">)</span><span class="p">,</span><span class="w"> </span><span class="ss">do</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://google.com/&quot;</span><span class="w">
+    </span><span class="kd">def</span><span class="w"> </span><span class="nf">timestamp</span><span class="p" data-group-id="2143093320-6">(</span><span class="bp">_</span><span class="p" data-group-id="2143093320-6">)</span><span class="p">,</span><span class="w"> </span><span class="ss">do</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;2016-05-05T21:04:13.203Z&quot;</span><span class="w">
+    </span><span class="kd">def</span><span class="w"> </span><span class="nf">color</span><span class="p" data-group-id="2143093320-7">(</span><span class="bp">_</span><span class="p" data-group-id="2143093320-7">)</span><span class="p">,</span><span class="w"> </span><span class="ss">do</span><span class="p">:</span><span class="w"> </span><span class="mi">431_948</span><span class="w">
 
-    </span><span class="kd">def</span><span class="w"> </span><span class="nf">fields</span><span class="p" data-group-id="8918533811-8">(</span><span class="bp">_</span><span class="p" data-group-id="8918533811-8">)</span><span class="w"> </span><span class="k" data-group-id="8918533811-9">do</span><span class="w">
-      </span><span class="p" data-group-id="8918533811-10">[</span><span class="w">
-        </span><span class="p" data-group-id="8918533811-11">%</span><span class="nc" data-group-id="8918533811-11">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="8918533811-11">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 1&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Test&quot;</span><span class="p" data-group-id="8918533811-11">}</span><span class="p">,</span><span class="w">
-        </span><span class="p" data-group-id="8918533811-12">%</span><span class="nc" data-group-id="8918533811-12">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="8918533811-12">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 2&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;More test&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">inline</span><span class="p">:</span><span class="w"> </span><span class="no">true</span><span class="p" data-group-id="8918533811-12">}</span><span class="w">
-      </span><span class="p" data-group-id="8918533811-10">]</span><span class="w">
-    </span><span class="k" data-group-id="8918533811-9">end</span><span class="w">
-  </span><span class="k" data-group-id="8918533811-1">end</span><span class="w">
+    </span><span class="kd">def</span><span class="w"> </span><span class="nf">fields</span><span class="p" data-group-id="2143093320-8">(</span><span class="bp">_</span><span class="p" data-group-id="2143093320-8">)</span><span class="w"> </span><span class="k" data-group-id="2143093320-9">do</span><span class="w">
+      </span><span class="p" data-group-id="2143093320-10">[</span><span class="w">
+        </span><span class="p" data-group-id="2143093320-11">%</span><span class="nc" data-group-id="2143093320-11">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="2143093320-11">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 1&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Test&quot;</span><span class="p" data-group-id="2143093320-11">}</span><span class="p">,</span><span class="w">
+        </span><span class="p" data-group-id="2143093320-12">%</span><span class="nc" data-group-id="2143093320-12">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="2143093320-12">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 2&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;More test&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">inline</span><span class="p">:</span><span class="w"> </span><span class="no">true</span><span class="p" data-group-id="2143093320-12">}</span><span class="w">
+      </span><span class="p" data-group-id="2143093320-10">]</span><span class="w">
+    </span><span class="k" data-group-id="2143093320-9">end</span><span class="w">
+  </span><span class="k" data-group-id="2143093320-1">end</span><span class="w">
 
-</span><span class="gp unselectable">iex&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">from</span><span class="p" data-group-id="8918533811-13">(</span><span class="p" data-group-id="8918533811-14">%</span><span class="nc" data-group-id="8918533811-14">MyApp.MyStruct</span><span class="p" data-group-id="8918533811-14">{</span><span class="p" data-group-id="8918533811-14">}</span><span class="p" data-group-id="8918533811-13">)</span><span class="w">
-</span><span class="p" data-group-id="8918533811-15">%</span><span class="nc" data-group-id="8918533811-15">Nostrum.Struct.Embed</span><span class="p" data-group-id="8918533811-15">{</span><span class="w">
+</span><span class="gp unselectable">iex&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">from</span><span class="p" data-group-id="2143093320-13">(</span><span class="p" data-group-id="2143093320-14">%</span><span class="nc" data-group-id="2143093320-14">MyApp.MyStruct</span><span class="p" data-group-id="2143093320-14">{</span><span class="p" data-group-id="2143093320-14">}</span><span class="p" data-group-id="2143093320-13">)</span><span class="w">
+</span><span class="p" data-group-id="2143093320-15">%</span><span class="nc" data-group-id="2143093320-15">Nostrum.Struct.Embed</span><span class="p" data-group-id="2143093320-15">{</span><span class="w">
   </span><span class="ss">title</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;craig&quot;</span><span class="p">,</span><span class="w">
   </span><span class="ss">description</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;nostrum&quot;</span><span class="p">,</span><span class="w">
   </span><span class="ss">url</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://google.com/&quot;</span><span class="p">,</span><span class="w">
   </span><span class="ss">timestamp</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;2016-05-05T21:04:13.203Z&quot;</span><span class="p">,</span><span class="w">
   </span><span class="ss">color</span><span class="p">:</span><span class="w"> </span><span class="mi">431_948</span><span class="p">,</span><span class="w">
-  </span><span class="ss">fields</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="8918533811-16">[</span><span class="w">
-    </span><span class="p" data-group-id="8918533811-17">%</span><span class="nc" data-group-id="8918533811-17">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="8918533811-17">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 1&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Test&quot;</span><span class="p" data-group-id="8918533811-17">}</span><span class="p">,</span><span class="w">
-    </span><span class="p" data-group-id="8918533811-18">%</span><span class="nc" data-group-id="8918533811-18">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="8918533811-18">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 2&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;More test&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">inline</span><span class="p">:</span><span class="w"> </span><span class="no">true</span><span class="p" data-group-id="8918533811-18">}</span><span class="w">
-  </span><span class="p" data-group-id="8918533811-16">]</span><span class="w">
-</span><span class="p" data-group-id="8918533811-15">}</span></code></pre><p>See this modules callbacks for a list of all the functions that can be implemented.</p><p>The implementation of these callbacks is optional. Not implemented functions will simply
+  </span><span class="ss">fields</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="2143093320-16">[</span><span class="w">
+    </span><span class="p" data-group-id="2143093320-17">%</span><span class="nc" data-group-id="2143093320-17">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="2143093320-17">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 1&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Test&quot;</span><span class="p" data-group-id="2143093320-17">}</span><span class="p">,</span><span class="w">
+    </span><span class="p" data-group-id="2143093320-18">%</span><span class="nc" data-group-id="2143093320-18">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="2143093320-18">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Field 2&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;More test&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">inline</span><span class="p">:</span><span class="w"> </span><span class="no">true</span><span class="p" data-group-id="2143093320-18">}</span><span class="w">
+  </span><span class="p" data-group-id="2143093320-16">]</span><span class="w">
+</span><span class="p" data-group-id="2143093320-15">}</span></code></pre><p>See this modules callbacks for a list of all the functions that can be implemented.</p><p>The implementation of these callbacks is optional. Not implemented functions will simply
 be ignored.</p>
     </section>
 
@@ -539,7 +539,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">author()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L143" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L141" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -567,7 +567,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">color()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L125" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L123" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -595,7 +595,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">description()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L116" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L114" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -623,7 +623,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">fields()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L146" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L144" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -651,7 +651,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">footer()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L128" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L126" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -679,7 +679,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">image()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L131" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L129" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -707,7 +707,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">provider()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L140" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L138" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -735,7 +735,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">t()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L148" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L146" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -777,7 +777,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">thumbnail()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L134" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L132" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -805,7 +805,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">timestamp()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L122" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L120" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -833,7 +833,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">title()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L110" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L108" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -861,7 +861,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">type()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L113" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L111" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -889,7 +889,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">url()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L119" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L117" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -917,7 +917,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">video()</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L137" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L135" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -957,7 +957,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">author(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L164" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L162" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -985,7 +985,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">color(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L165" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L163" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1013,7 +1013,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">description(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L167" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L165" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1041,7 +1041,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">fields(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L166" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L164" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1069,7 +1069,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">footer(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L168" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L166" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1097,7 +1097,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">image(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L169" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L167" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1125,7 +1125,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">thumbnail(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L170" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L168" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1153,7 +1153,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">timestamp(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L171" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L169" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1181,7 +1181,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">title(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L172" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L170" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1209,7 +1209,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">url(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L173" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L171" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1249,7 +1249,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">from(struct)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L479" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L477" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1271,7 +1271,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">put_author(embed, name, url, icon_url)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L421" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L419" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1297,15 +1297,15 @@ be ignored.</p>
   </a>
   <span class="text">Examples</span>
 </h2>
-<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="8661794510-1">%</span><span class="nc" data-group-id="8661794510-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="8661794510-1">{</span><span class="p" data-group-id="8661794510-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_author</span><span class="p" data-group-id="8661794510-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;skippi&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;https://github.com/skippi&quot;</span><span class="p">,</span><span class="w"> </span><span class="no">nil</span><span class="p" data-group-id="8661794510-2">)</span><span class="w">
-</span><span class="p" data-group-id="8661794510-3">%</span><span class="nc" data-group-id="8661794510-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="8661794510-3">{</span><span class="w">
-  </span><span class="ss">author</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="8661794510-4">%</span><span class="nc" data-group-id="8661794510-4">Nostrum.Struct.Embed.Author</span><span class="p" data-group-id="8661794510-4">{</span><span class="w">
+<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="5888761483-1">%</span><span class="nc" data-group-id="5888761483-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="5888761483-1">{</span><span class="p" data-group-id="5888761483-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_author</span><span class="p" data-group-id="5888761483-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;skippi&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;https://github.com/skippi&quot;</span><span class="p">,</span><span class="w"> </span><span class="no">nil</span><span class="p" data-group-id="5888761483-2">)</span><span class="w">
+</span><span class="p" data-group-id="5888761483-3">%</span><span class="nc" data-group-id="5888761483-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="5888761483-3">{</span><span class="w">
+  </span><span class="ss">author</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="5888761483-4">%</span><span class="nc" data-group-id="5888761483-4">Nostrum.Struct.Embed.Author</span><span class="p" data-group-id="5888761483-4">{</span><span class="w">
     </span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;skippi&quot;</span><span class="p">,</span><span class="w">
     </span><span class="ss">url</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://github.com/skippi&quot;</span><span class="p">,</span><span class="w">
     </span><span class="ss">icon_url</span><span class="p">:</span><span class="w"> </span><span class="no">nil</span><span class="w">
-  </span><span class="p" data-group-id="8661794510-4">}</span><span class="w">
-</span><span class="p" data-group-id="8661794510-3">}</span></code></pre>
+  </span><span class="p" data-group-id="5888761483-4">}</span><span class="w">
+</span><span class="p" data-group-id="5888761483-3">}</span></code></pre>
   </section>
 </section>
 <section class="detail" id="put_color/2">
@@ -1318,7 +1318,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">put_color(embed, value)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L287" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L285" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1339,9 +1339,9 @@ be ignored.</p>
   </a>
   <span class="text">Examples</span>
 </h2>
-<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="3758542985-1">%</span><span class="nc" data-group-id="3758542985-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="3758542985-1">{</span><span class="p" data-group-id="3758542985-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_color</span><span class="p" data-group-id="3758542985-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="mi">431948</span><span class="p" data-group-id="3758542985-2">)</span><span class="w">
-</span><span class="p" data-group-id="3758542985-3">%</span><span class="nc" data-group-id="3758542985-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="3758542985-3">{</span><span class="ss">color</span><span class="p">:</span><span class="w"> </span><span class="mi">431948</span><span class="p" data-group-id="3758542985-3">}</span></code></pre>
+<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="6646413962-1">%</span><span class="nc" data-group-id="6646413962-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="6646413962-1">{</span><span class="p" data-group-id="6646413962-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_color</span><span class="p" data-group-id="6646413962-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="mi">431948</span><span class="p" data-group-id="6646413962-2">)</span><span class="w">
+</span><span class="p" data-group-id="6646413962-3">%</span><span class="nc" data-group-id="6646413962-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="6646413962-3">{</span><span class="ss">color</span><span class="p">:</span><span class="w"> </span><span class="mi">431948</span><span class="p" data-group-id="6646413962-3">}</span></code></pre>
   </section>
 </section>
 <section class="detail" id="put_description/2">
@@ -1354,7 +1354,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">put_description(embed, value)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L239" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L237" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1375,9 +1375,9 @@ be ignored.</p>
   </a>
   <span class="text">Examples</span>
 </h2>
-<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="6141899711-1">%</span><span class="nc" data-group-id="6141899711-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="6141899711-1">{</span><span class="p" data-group-id="6141899711-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_description</span><span class="p" data-group-id="6141899711-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;An elixir library for the discord API.&quot;</span><span class="p" data-group-id="6141899711-2">)</span><span class="w">
-</span><span class="p" data-group-id="6141899711-3">%</span><span class="nc" data-group-id="6141899711-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="6141899711-3">{</span><span class="ss">description</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;An elixir library for the discord API.&quot;</span><span class="p" data-group-id="6141899711-3">}</span></code></pre>
+<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="4026611549-1">%</span><span class="nc" data-group-id="4026611549-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="4026611549-1">{</span><span class="p" data-group-id="4026611549-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_description</span><span class="p" data-group-id="4026611549-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;An elixir library for the discord API.&quot;</span><span class="p" data-group-id="4026611549-2">)</span><span class="w">
+</span><span class="p" data-group-id="4026611549-3">%</span><span class="nc" data-group-id="4026611549-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="4026611549-3">{</span><span class="ss">description</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;An elixir library for the discord API.&quot;</span><span class="p" data-group-id="4026611549-3">}</span></code></pre>
   </section>
 </section>
 <section class="detail" id="put_field/4">
@@ -1392,7 +1392,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">put_field(embed, name, value, inline \\ nil)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L460" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L458" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1418,26 +1418,26 @@ be ignored.</p>
   </a>
   <span class="text">Examples</span>
 </h2>
-<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="6398201670-1">%</span><span class="nc" data-group-id="6398201670-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="6398201670-1">{</span><span class="p" data-group-id="6398201670-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_field</span><span class="p" data-group-id="6398201670-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;First User&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;b1nzy&quot;</span><span class="p" data-group-id="6398201670-2">)</span><span class="w">
-</span><span class="p" data-group-id="6398201670-3">%</span><span class="nc" data-group-id="6398201670-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="6398201670-3">{</span><span class="w">
-  </span><span class="ss">fields</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="6398201670-4">[</span><span class="w">
-    </span><span class="p" data-group-id="6398201670-5">%</span><span class="nc" data-group-id="6398201670-5">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="6398201670-5">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;First User&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;b1nzy&quot;</span><span class="p" data-group-id="6398201670-5">}</span><span class="w">
-  </span><span class="p" data-group-id="6398201670-4">]</span><span class="w">
-</span><span class="p" data-group-id="6398201670-3">}</span><span class="w">
+<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="4863162920-1">%</span><span class="nc" data-group-id="4863162920-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="4863162920-1">{</span><span class="p" data-group-id="4863162920-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_field</span><span class="p" data-group-id="4863162920-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;First User&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;b1nzy&quot;</span><span class="p" data-group-id="4863162920-2">)</span><span class="w">
+</span><span class="p" data-group-id="4863162920-3">%</span><span class="nc" data-group-id="4863162920-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="4863162920-3">{</span><span class="w">
+  </span><span class="ss">fields</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="4863162920-4">[</span><span class="w">
+    </span><span class="p" data-group-id="4863162920-5">%</span><span class="nc" data-group-id="4863162920-5">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="4863162920-5">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;First User&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;b1nzy&quot;</span><span class="p" data-group-id="4863162920-5">}</span><span class="w">
+  </span><span class="p" data-group-id="4863162920-4">]</span><span class="w">
+</span><span class="p" data-group-id="4863162920-3">}</span><span class="w">
 
-</span><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="6398201670-6">%</span><span class="nc" data-group-id="6398201670-6">Nostrum.Struct.Embed</span><span class="p" data-group-id="6398201670-6">{</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="ss">fields</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="6398201670-7">[</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">    </span><span class="p" data-group-id="6398201670-8">%</span><span class="nc" data-group-id="6398201670-8">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="6398201670-8">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;First User&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;b1nzy&quot;</span><span class="p" data-group-id="6398201670-8">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="p" data-group-id="6398201670-7">]</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="p" data-group-id="6398201670-6">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_field</span><span class="p" data-group-id="6398201670-9">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Second User&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Danny&quot;</span><span class="p" data-group-id="6398201670-9">)</span><span class="w">
-</span><span class="p" data-group-id="6398201670-10">%</span><span class="nc" data-group-id="6398201670-10">Nostrum.Struct.Embed</span><span class="p" data-group-id="6398201670-10">{</span><span class="w">
-  </span><span class="ss">fields</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="6398201670-11">[</span><span class="w">
-    </span><span class="p" data-group-id="6398201670-12">%</span><span class="nc" data-group-id="6398201670-12">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="6398201670-12">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;First User&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;b1nzy&quot;</span><span class="p" data-group-id="6398201670-12">}</span><span class="p">,</span><span class="w">
-    </span><span class="p" data-group-id="6398201670-13">%</span><span class="nc" data-group-id="6398201670-13">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="6398201670-13">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Second User&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Danny&quot;</span><span class="p" data-group-id="6398201670-13">}</span><span class="w">
-  </span><span class="p" data-group-id="6398201670-11">]</span><span class="w">
-</span><span class="p" data-group-id="6398201670-10">}</span></code></pre>
+</span><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="4863162920-6">%</span><span class="nc" data-group-id="4863162920-6">Nostrum.Struct.Embed</span><span class="p" data-group-id="4863162920-6">{</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="ss">fields</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="4863162920-7">[</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">    </span><span class="p" data-group-id="4863162920-8">%</span><span class="nc" data-group-id="4863162920-8">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="4863162920-8">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;First User&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;b1nzy&quot;</span><span class="p" data-group-id="4863162920-8">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="w">  </span><span class="p" data-group-id="4863162920-7">]</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="p" data-group-id="4863162920-6">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_field</span><span class="p" data-group-id="4863162920-9">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Second User&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Danny&quot;</span><span class="p" data-group-id="4863162920-9">)</span><span class="w">
+</span><span class="p" data-group-id="4863162920-10">%</span><span class="nc" data-group-id="4863162920-10">Nostrum.Struct.Embed</span><span class="p" data-group-id="4863162920-10">{</span><span class="w">
+  </span><span class="ss">fields</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="4863162920-11">[</span><span class="w">
+    </span><span class="p" data-group-id="4863162920-12">%</span><span class="nc" data-group-id="4863162920-12">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="4863162920-12">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;First User&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;b1nzy&quot;</span><span class="p" data-group-id="4863162920-12">}</span><span class="p">,</span><span class="w">
+    </span><span class="p" data-group-id="4863162920-13">%</span><span class="nc" data-group-id="4863162920-13">Nostrum.Struct.Embed.Field</span><span class="p" data-group-id="4863162920-13">{</span><span class="ss">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Second User&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">value</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Danny&quot;</span><span class="p" data-group-id="4863162920-13">}</span><span class="w">
+  </span><span class="p" data-group-id="4863162920-11">]</span><span class="w">
+</span><span class="p" data-group-id="4863162920-10">}</span></code></pre>
   </section>
 </section>
 <section class="detail" id="put_footer/3">
@@ -1452,7 +1452,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">put_footer(embed, text, icon_url \\ nil)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L317" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L315" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1477,23 +1477,23 @@ be ignored.</p>
   </a>
   <span class="text">Examples</span>
 </h2>
-<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="5893072580-1">%</span><span class="nc" data-group-id="5893072580-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="5893072580-1">{</span><span class="p" data-group-id="5893072580-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_footer</span><span class="p" data-group-id="5893072580-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Discord API&quot;</span><span class="p">,</span><span class="w"> </span><span class="no">nil</span><span class="p" data-group-id="5893072580-2">)</span><span class="w">
-</span><span class="p" data-group-id="5893072580-3">%</span><span class="nc" data-group-id="5893072580-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="5893072580-3">{</span><span class="w">
-  </span><span class="ss">footer</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="5893072580-4">%</span><span class="nc" data-group-id="5893072580-4">Nostrum.Struct.Embed.Footer</span><span class="p" data-group-id="5893072580-4">{</span><span class="w">
+<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="2689246415-1">%</span><span class="nc" data-group-id="2689246415-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="2689246415-1">{</span><span class="p" data-group-id="2689246415-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_footer</span><span class="p" data-group-id="2689246415-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Discord API&quot;</span><span class="p">,</span><span class="w"> </span><span class="no">nil</span><span class="p" data-group-id="2689246415-2">)</span><span class="w">
+</span><span class="p" data-group-id="2689246415-3">%</span><span class="nc" data-group-id="2689246415-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="2689246415-3">{</span><span class="w">
+  </span><span class="ss">footer</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="2689246415-4">%</span><span class="nc" data-group-id="2689246415-4">Nostrum.Struct.Embed.Footer</span><span class="p" data-group-id="2689246415-4">{</span><span class="w">
     </span><span class="ss">text</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Discord API&quot;</span><span class="p">,</span><span class="w">
     </span><span class="ss">icon_url</span><span class="p">:</span><span class="w"> </span><span class="no">nil</span><span class="w">
-  </span><span class="p" data-group-id="5893072580-4">}</span><span class="w">
-</span><span class="p" data-group-id="5893072580-3">}</span><span class="w">
+  </span><span class="p" data-group-id="2689246415-4">}</span><span class="w">
+</span><span class="p" data-group-id="2689246415-3">}</span><span class="w">
 
-</span><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="5893072580-5">%</span><span class="nc" data-group-id="5893072580-5">Nostrum.Struct.Embed</span><span class="p" data-group-id="5893072580-5">{</span><span class="p" data-group-id="5893072580-5">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_footer</span><span class="p" data-group-id="5893072580-6">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;nostrum footer&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;https://discord.com/assets/53ef346458017da2062aca5c7955946b.svg&quot;</span><span class="p" data-group-id="5893072580-6">)</span><span class="w">
-</span><span class="p" data-group-id="5893072580-7">%</span><span class="nc" data-group-id="5893072580-7">Nostrum.Struct.Embed</span><span class="p" data-group-id="5893072580-7">{</span><span class="w">
-  </span><span class="ss">footer</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="5893072580-8">%</span><span class="nc" data-group-id="5893072580-8">Nostrum.Struct.Embed.Footer</span><span class="p" data-group-id="5893072580-8">{</span><span class="w">
+</span><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="2689246415-5">%</span><span class="nc" data-group-id="2689246415-5">Nostrum.Struct.Embed</span><span class="p" data-group-id="2689246415-5">{</span><span class="p" data-group-id="2689246415-5">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_footer</span><span class="p" data-group-id="2689246415-6">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;nostrum footer&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;https://discord.com/assets/53ef346458017da2062aca5c7955946b.svg&quot;</span><span class="p" data-group-id="2689246415-6">)</span><span class="w">
+</span><span class="p" data-group-id="2689246415-7">%</span><span class="nc" data-group-id="2689246415-7">Nostrum.Struct.Embed</span><span class="p" data-group-id="2689246415-7">{</span><span class="w">
+  </span><span class="ss">footer</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="2689246415-8">%</span><span class="nc" data-group-id="2689246415-8">Nostrum.Struct.Embed.Footer</span><span class="p" data-group-id="2689246415-8">{</span><span class="w">
     </span><span class="ss">text</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;nostrum footer&quot;</span><span class="p">,</span><span class="w">
     </span><span class="ss">icon_url</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://discord.com/assets/53ef346458017da2062aca5c7955946b.svg&quot;</span><span class="w">
-  </span><span class="p" data-group-id="5893072580-8">}</span><span class="w">
-</span><span class="p" data-group-id="5893072580-7">}</span></code></pre>
+  </span><span class="p" data-group-id="2689246415-8">}</span><span class="w">
+</span><span class="p" data-group-id="2689246415-7">}</span></code></pre>
   </section>
 </section>
 <section class="detail" id="put_image/2">
@@ -1506,7 +1506,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">put_image(embed, url)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L342" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L340" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1527,13 +1527,13 @@ be ignored.</p>
   </a>
   <span class="text">Examples</span>
 </h2>
-<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="6906404405-1">%</span><span class="nc" data-group-id="6906404405-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="6906404405-1">{</span><span class="p" data-group-id="6906404405-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_image</span><span class="p" data-group-id="6906404405-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;https://discord.com/assets/af92e60c16b7019f34a467383b31490a.svg&quot;</span><span class="p" data-group-id="6906404405-2">)</span><span class="w">
-</span><span class="p" data-group-id="6906404405-3">%</span><span class="nc" data-group-id="6906404405-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="6906404405-3">{</span><span class="w">
-  </span><span class="ss">image</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="6906404405-4">%</span><span class="nc" data-group-id="6906404405-4">Nostrum.Struct.Embed.Image</span><span class="p" data-group-id="6906404405-4">{</span><span class="w">
+<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="9672278709-1">%</span><span class="nc" data-group-id="9672278709-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="9672278709-1">{</span><span class="p" data-group-id="9672278709-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_image</span><span class="p" data-group-id="9672278709-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;https://discord.com/assets/af92e60c16b7019f34a467383b31490a.svg&quot;</span><span class="p" data-group-id="9672278709-2">)</span><span class="w">
+</span><span class="p" data-group-id="9672278709-3">%</span><span class="nc" data-group-id="9672278709-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="9672278709-3">{</span><span class="w">
+  </span><span class="ss">image</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="9672278709-4">%</span><span class="nc" data-group-id="9672278709-4">Nostrum.Struct.Embed.Image</span><span class="p" data-group-id="9672278709-4">{</span><span class="w">
     </span><span class="ss">url</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://discord.com/assets/af92e60c16b7019f34a467383b31490a.svg&quot;</span><span class="w">
-  </span><span class="p" data-group-id="6906404405-4">}</span><span class="w">
-</span><span class="p" data-group-id="6906404405-3">}</span></code></pre>
+  </span><span class="p" data-group-id="9672278709-4">}</span><span class="w">
+</span><span class="p" data-group-id="9672278709-3">}</span></code></pre>
   </section>
 </section>
 <section class="detail" id="put_thumbnail/2">
@@ -1546,7 +1546,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">put_thumbnail(embed, url)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L370" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L368" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1567,13 +1567,13 @@ be ignored.</p>
   </a>
   <span class="text">Examples</span>
 </h2>
-<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="1753678538-1">%</span><span class="nc" data-group-id="1753678538-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="1753678538-1">{</span><span class="p" data-group-id="1753678538-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_thumbnail</span><span class="p" data-group-id="1753678538-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;https://discord.com/assets/af92e60c16b7019f34a467383b31490a.svg&quot;</span><span class="p" data-group-id="1753678538-2">)</span><span class="w">
-</span><span class="p" data-group-id="1753678538-3">%</span><span class="nc" data-group-id="1753678538-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="1753678538-3">{</span><span class="w">
-  </span><span class="ss">thumbnail</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="1753678538-4">%</span><span class="nc" data-group-id="1753678538-4">Nostrum.Struct.Embed.Thumbnail</span><span class="p" data-group-id="1753678538-4">{</span><span class="w">
+<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="5878089602-1">%</span><span class="nc" data-group-id="5878089602-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="5878089602-1">{</span><span class="p" data-group-id="5878089602-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_thumbnail</span><span class="p" data-group-id="5878089602-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;https://discord.com/assets/af92e60c16b7019f34a467383b31490a.svg&quot;</span><span class="p" data-group-id="5878089602-2">)</span><span class="w">
+</span><span class="p" data-group-id="5878089602-3">%</span><span class="nc" data-group-id="5878089602-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="5878089602-3">{</span><span class="w">
+  </span><span class="ss">thumbnail</span><span class="p">:</span><span class="w"> </span><span class="p" data-group-id="5878089602-4">%</span><span class="nc" data-group-id="5878089602-4">Nostrum.Struct.Embed.Thumbnail</span><span class="p" data-group-id="5878089602-4">{</span><span class="w">
     </span><span class="ss">url</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://discord.com/assets/af92e60c16b7019f34a467383b31490a.svg&quot;</span><span class="w">
-  </span><span class="p" data-group-id="1753678538-4">}</span><span class="w">
-</span><span class="p" data-group-id="1753678538-3">}</span></code></pre>
+  </span><span class="p" data-group-id="5878089602-4">}</span><span class="w">
+</span><span class="p" data-group-id="5878089602-3">}</span></code></pre>
   </section>
 </section>
 <section class="detail" id="put_timestamp/2">
@@ -1586,7 +1586,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">put_timestamp(embed, value)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L271" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L269" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1607,9 +1607,9 @@ be ignored.</p>
   </a>
   <span class="text">Examples</span>
 </h2>
-<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="8837987762-1">%</span><span class="nc" data-group-id="8837987762-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="8837987762-1">{</span><span class="p" data-group-id="8837987762-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_timestamp</span><span class="p" data-group-id="8837987762-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;2018-04-21T17:33:51.893000Z&quot;</span><span class="p" data-group-id="8837987762-2">)</span><span class="w">
-</span><span class="p" data-group-id="8837987762-3">%</span><span class="nc" data-group-id="8837987762-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="8837987762-3">{</span><span class="ss">timestamp</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;2018-04-21T17:33:51.893000Z&quot;</span><span class="p" data-group-id="8837987762-3">}</span></code></pre>
+<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="8048723470-1">%</span><span class="nc" data-group-id="8048723470-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="8048723470-1">{</span><span class="p" data-group-id="8048723470-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_timestamp</span><span class="p" data-group-id="8048723470-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;2018-04-21T17:33:51.893000Z&quot;</span><span class="p" data-group-id="8048723470-2">)</span><span class="w">
+</span><span class="p" data-group-id="8048723470-3">%</span><span class="nc" data-group-id="8048723470-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="8048723470-3">{</span><span class="ss">timestamp</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;2018-04-21T17:33:51.893000Z&quot;</span><span class="p" data-group-id="8048723470-3">}</span></code></pre>
   </section>
 </section>
 <section class="detail" id="put_title/2">
@@ -1622,7 +1622,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">put_title(embed, value)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L217" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L215" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1643,9 +1643,9 @@ be ignored.</p>
   </a>
   <span class="text">Examples</span>
 </h2>
-<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="1899978585-1">%</span><span class="nc" data-group-id="1899978585-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="1899978585-1">{</span><span class="p" data-group-id="1899978585-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_title</span><span class="p" data-group-id="1899978585-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;nostrum&quot;</span><span class="p" data-group-id="1899978585-2">)</span><span class="w">
-</span><span class="p" data-group-id="1899978585-3">%</span><span class="nc" data-group-id="1899978585-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="1899978585-3">{</span><span class="ss">title</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;nostrum&quot;</span><span class="p" data-group-id="1899978585-3">}</span></code></pre>
+<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="2380610259-1">%</span><span class="nc" data-group-id="2380610259-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="2380610259-1">{</span><span class="p" data-group-id="2380610259-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_title</span><span class="p" data-group-id="2380610259-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;nostrum&quot;</span><span class="p" data-group-id="2380610259-2">)</span><span class="w">
+</span><span class="p" data-group-id="2380610259-3">%</span><span class="nc" data-group-id="2380610259-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="2380610259-3">{</span><span class="ss">title</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;nostrum&quot;</span><span class="p" data-group-id="2380610259-3">}</span></code></pre>
   </section>
 </section>
 <section class="detail" id="put_url/2">
@@ -1658,7 +1658,7 @@ be ignored.</p>
       <h1 class="signature" translate="no">put_url(embed, value)</h1>
 
 
-        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L255" class="icon-action" rel="help" aria-label="View Source">
+        <a href="https://github.com/Kraigie/nostrum/blob/master/lib/nostrum/struct/embed.ex#L253" class="icon-action" rel="help" aria-label="View Source">
           <i class="ri-code-s-slash-line" aria-hidden="true"></i>
         </a>
 
@@ -1679,9 +1679,9 @@ be ignored.</p>
   </a>
   <span class="text">Examples</span>
 </h2>
-<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="6853309126-1">%</span><span class="nc" data-group-id="6853309126-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="6853309126-1">{</span><span class="p" data-group-id="6853309126-1">}</span><span class="w">
-</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_url</span><span class="p" data-group-id="6853309126-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;https://github.com/Kraigie/nostrum&quot;</span><span class="p" data-group-id="6853309126-2">)</span><span class="w">
-</span><span class="p" data-group-id="6853309126-3">%</span><span class="nc" data-group-id="6853309126-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="6853309126-3">{</span><span class="ss">url</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://github.com/Kraigie/nostrum&quot;</span><span class="p" data-group-id="6853309126-3">}</span></code></pre>
+<pre><code class="makeup elixir" translate="no"><span class="gp unselectable">iex&gt; </span><span class="n">embed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p" data-group-id="0255690159-1">%</span><span class="nc" data-group-id="0255690159-1">Nostrum.Struct.Embed</span><span class="p" data-group-id="0255690159-1">{</span><span class="p" data-group-id="0255690159-1">}</span><span class="w">
+</span><span class="gp unselectable">...&gt; </span><span class="nc">Nostrum.Struct.Embed</span><span class="o">.</span><span class="n">put_url</span><span class="p" data-group-id="0255690159-2">(</span><span class="n">embed</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;https://github.com/Kraigie/nostrum&quot;</span><span class="p" data-group-id="0255690159-2">)</span><span class="w">
+</span><span class="p" data-group-id="0255690159-3">%</span><span class="nc" data-group-id="0255690159-3">Nostrum.Struct.Embed</span><span class="p" data-group-id="0255690159-3">{</span><span class="ss">url</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://github.com/Kraigie/nostrum&quot;</span><span class="p" data-group-id="0255690159-3">}</span></code></pre>
   </section>
 </section>
 
