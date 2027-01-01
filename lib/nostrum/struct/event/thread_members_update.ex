@@ -17,8 +17,8 @@ defmodule Nostrum.Struct.Event.ThreadMembersUpdate do
     :removed_member_ids
   ]
 
-  alias Nostrum.Struct.{Channel, Guild, ThreadMember, User}
   alias Nostrum.{Snowflake, Util}
+  alias Nostrum.Struct.{Channel, Guild, ThreadMember, User}
 
   @typedoc """
   The id of the thread.

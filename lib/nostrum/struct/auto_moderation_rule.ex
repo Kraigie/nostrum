@@ -4,12 +4,12 @@ defmodule Nostrum.Struct.AutoModerationRule do
   """
   @moduledoc since: "0.7.0"
 
+  alias Nostrum.{Snowflake, Util}
   alias Nostrum.Struct.AutoModerationRule.{Action, TriggerMetadata}
   alias Nostrum.Struct.Channel
   alias Nostrum.Struct.Guild
   alias Nostrum.Struct.Guild.Role
   alias Nostrum.Struct.User
-  alias Nostrum.{Snowflake, Util}
 
   defstruct [
     :id,

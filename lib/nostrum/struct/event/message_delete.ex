@@ -3,8 +3,8 @@ defmodule Nostrum.Struct.Event.MessageDelete do
   Struct representing a Message Delete event
   """
 
-  alias Nostrum.Struct.{Channel, Guild, Message}
   alias Nostrum.{Snowflake, Util}
+  alias Nostrum.Struct.{Channel, Guild, Message}
 
   defstruct [
     :id,

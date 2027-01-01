@@ -50,7 +50,7 @@ defmodule Nostrum.Voice.Session do
         Logger.metadata(guild: guild_id, channel: channel_id, bot: bot_options.name)
     end
 
-    [host, port] = String.split(voice.gateway, ":")
+    %URI{host: host, port: port, path: path} = URI.parse("//#{voice.gateway}")
 
     gun_opts = %{
       protocols: [:http],
@@ -59,10 +59,10 @@ defmodule Nostrum.Voice.Session do
       tls_opts: Constants.gun_tls_opts()
     }
 
-    {:ok, worker} = :gun.open(:binary.bin_to_list(host), String.to_integer(port), gun_opts)
+    {:ok, worker} = :gun.open(:binary.bin_to_list(host), port, gun_opts)
 
     {:ok, :http} = :gun.await_up(worker, @timeout_connect)
-    stream = :gun.ws_upgrade(worker, @gateway_qs)
+    stream = :gun.ws_upgrade(worker, "#{path}#{@gateway_qs}")
     {:upgrade, ["websocket"], _} = :gun.await(worker, stream, @timeout_ws_upgrade)
 
     state = %VoiceWSState{
@@ -158,7 +158,8 @@ defmodule Nostrum.Voice.Session do
   end
 
   def handle_info({:gun_up, worker, _proto}, state) do
-    stream = :gun.ws_upgrade(worker, @gateway_qs)
+    %URI{path: path} = URI.parse("//#{state.gateway}")
+    stream = :gun.ws_upgrade(worker, "#{path}#{@gateway_qs}")
     {:upgrade, ["websocket"], _} = :gun.await(worker, stream, @timeout_ws_upgrade)
     Logger.warning("Reconnected after connection broke")
     {:noreply, %{state | heartbeat_ack: true}}

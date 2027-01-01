@@ -4,10 +4,10 @@ defmodule Nostrum.Struct.Event.GuildIntegrationDelete do
   """
   @moduledoc since: "0.5.1"
 
+  alias Nostrum.{Snowflake, Util}
   alias Nostrum.Struct.Guild
   alias Nostrum.Struct.Guild.Integration
   alias Nostrum.Struct.Guild.Integration.Application, as: IntegrationApplication
-  alias Nostrum.{Snowflake, Util}
 
   defstruct [:id, :guild_id, :application_id]
 

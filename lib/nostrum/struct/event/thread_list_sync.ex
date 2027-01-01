@@ -6,8 +6,8 @@ defmodule Nostrum.Struct.Event.ThreadListSync do
   """
   @moduledoc since: "0.5.1"
 
-  alias Nostrum.Struct.{Channel, Guild, ThreadMember}
   alias Nostrum.{Snowflake, Util}
+  alias Nostrum.Struct.{Channel, Guild, ThreadMember}
 
   defstruct [
     :guild_id,

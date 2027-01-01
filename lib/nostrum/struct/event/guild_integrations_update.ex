@@ -2,8 +2,8 @@ defmodule Nostrum.Struct.Event.GuildIntegrationsUpdate do
   @moduledoc "Sent when a guild integration is updated"
   @moduledoc since: "0.5.0"
 
-  alias Nostrum.Struct.Guild
   alias Nostrum.{Snowflake, Util}
+  alias Nostrum.Struct.Guild
 
   defstruct [:guild_id]
 

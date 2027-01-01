@@ -2,9 +2,9 @@ defmodule Nostrum.Struct.Event.MessageReactionAdd do
   @moduledoc "Sent when a user adds a reaction to a message"
   @moduledoc since: "0.5.0"
 
-  alias Nostrum.Struct.Guild.Member
-  alias Nostrum.Struct.{Channel, Emoji, Guild, Message, User}
   alias Nostrum.{Snowflake, Util}
+  alias Nostrum.Struct.{Channel, Emoji, Guild, Message, User}
+  alias Nostrum.Struct.Guild.Member
 
   defstruct [:user_id, :channel_id, :message_id, :guild_id, :member, :emoji]
 

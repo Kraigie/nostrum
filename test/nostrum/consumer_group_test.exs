@@ -54,7 +54,7 @@ defmodule Nostrum.ConsumerGroupTest do
     # :noop events are explicitly filtered out before being dispatched to ConsumerGroup
     test "raises on dispatching malformed events", %{bot_name: bot_name} do
       assert_raise FunctionClauseError, fn ->
-        ConsumerGroup.dispatch(:noop, bot_name)
+        ConsumerGroup.dispatch(Process.get(:unused, :noop), bot_name)
       end
     end
   end

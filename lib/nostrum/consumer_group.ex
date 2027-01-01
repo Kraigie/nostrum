@@ -31,7 +31,7 @@ defmodule Nostrum.ConsumerGroup do
   Stop monitoring the given reference.
   """
   @doc since: "0.9.0"
-  @spec demonitor(reference()) :: :ok | false
+  @spec demonitor(reference()) :: :ok
   def demonitor(ref) do
     :pg.demonitor(scope_name(), ref)
   end

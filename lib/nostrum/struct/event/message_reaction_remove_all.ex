@@ -2,8 +2,8 @@ defmodule Nostrum.Struct.Event.MessageReactionRemoveAll do
   @moduledoc "Sent when a user explicitly removes all reactions from a message"
   @moduledoc since: "0.5.0"
 
-  alias Nostrum.Struct.{Channel, Guild, Message}
   alias Nostrum.{Snowflake, Util}
+  alias Nostrum.Struct.{Channel, Guild, Message}
 
   defstruct [:channel_id, :message_id, :guild_id]
 

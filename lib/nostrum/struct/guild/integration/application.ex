@@ -4,8 +4,8 @@ defmodule Nostrum.Struct.Guild.Integration.Application do
   """
   @moduledoc since: "0.5.1"
 
-  alias Nostrum.Struct.User
   alias Nostrum.{Snowflake, Util}
+  alias Nostrum.Struct.User
 
   defstruct [:id, :name, :icon, :description, :summary, :bot]
 

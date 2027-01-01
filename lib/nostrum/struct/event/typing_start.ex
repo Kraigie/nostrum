@@ -2,11 +2,11 @@ defmodule Nostrum.Struct.Event.TypingStart do
   @moduledoc "Sent when a user starts typing in a channel"
   @moduledoc since: "0.5.0"
 
+  alias Nostrum.{Snowflake, Util}
   alias Nostrum.Struct.Channel
   alias Nostrum.Struct.Guild
   alias Nostrum.Struct.Guild.Member
   alias Nostrum.Struct.User
-  alias Nostrum.{Snowflake, Util}
 
   defstruct [:channel_id, :guild_id, :user_id, :timestamp, :member]
 

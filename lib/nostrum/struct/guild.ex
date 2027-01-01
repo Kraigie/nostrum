@@ -15,10 +15,11 @@ defmodule Nostrum.Struct.Guild do
   Struct representing a Discord guild.
   """
 
+  alias Nostrum.{Constants, Snowflake, Util}
   alias Nostrum.Struct.{Channel, Emoji, Sticker, User}
   alias Nostrum.Struct.Guild.{Role, ScheduledEvent}
-  alias Nostrum.{Constants, Snowflake, Util}
 
+  # credo:disable-for-next-line Credo.Check.Warning.StructFieldAmount
   defstruct [
     :id,
     :name,

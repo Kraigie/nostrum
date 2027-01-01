@@ -4,9 +4,9 @@ defmodule Nostrum.Struct.Guild.ScheduledEvent.User do
   """
   @moduledoc since: "0.5.0"
 
+  alias Nostrum.{Snowflake, Util}
   alias Nostrum.Struct.Guild.{Member, ScheduledEvent}
   alias Nostrum.Struct.User
-  alias Nostrum.{Snowflake, Util}
 
   defstruct [
     :guild_scheduled_event_id,

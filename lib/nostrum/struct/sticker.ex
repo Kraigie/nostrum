@@ -5,8 +5,8 @@ defmodule Nostrum.Struct.Sticker do
   """
   @moduledoc since: "0.10.0"
 
-  alias Nostrum.Struct.{Guild, User}
   alias Nostrum.{Constants, Snowflake, Util}
+  alias Nostrum.Struct.{Guild, User}
 
   defstruct [
     :id,
